@@ -324,14 +324,6 @@ GET /role/b7c3a5ef-44f1-4e25-98b1-2f0c38c7e11f
 }
 ```
 
-***
 
-# Вопросы к разработчику
-1. Как осуществляется доступ к сервису?
-1. Где взять информацию об этих типах данных: FullName, Gender, ExtendedAddress?
-1. Как разработчик поймет, что ошибка на его стороне, а не в сервисе? Есть ли обработка ошибок?
-1. В рассказе используется PersonId, равняется ли это guid в сущности Person?
-1. Какие фактические endpoints используются для запросов? В данной документации используются следующие endpoints на основе примера из рассказа разработчика в пункте 1 "Вместо POST /person -> PUT /person/{PersonId}": GET /person/{personId}, DELETE /person/{personId}, GET	/person, PUT /position/{personId}/{OrganizationId}, GET /position/{personId}/{OrganizationId}, PUT /role/{OrganizationId}/{RoleType}, GET /role/{OrganizationId}/{RoleType}, GET /role/{OrganizationId}, GET /role, DELETE /role/{OrganizationId}/{RoleType}, DELETE /role/{OrganizationId}.
-1. В пункте 6 рассказа разработчика "Добавили симметричный созданию роли метод удаления DELETE. А также, чтобы не нагружать сервис, сделали метод удаления всех ролей" имеется в виду удаление всех ролей или в организации? 
 
 
